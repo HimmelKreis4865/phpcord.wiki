@@ -39,3 +39,21 @@ Sends a message in the channel. Head over to [Message Builder](#message-builder)
 
 
 ## Message Builder
+
+```php
+MessageBuilder::build(content: string, tts: bool)
+```
+This returns a MessageBuilder instance that you can use to further edit the message:
+
+Add an Embed to a message:
+```php
+MessageBuilder->addEmbed(Embed)
+```
+[Embed details](#embed)
+
+
+Add an Attachment to a message:
+```php
+MessageBuilder->addAttachment(Attachment)
+```
+[Attachment details](#attachment)
